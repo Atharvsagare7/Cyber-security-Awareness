@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CyberSafe India – Cyber Security & Fraud Awareness Portal. Educational guide covering UPI & banking safety, phishing, fake websites, Cyber Guardian assistant, LinkShield URL analyzer, interactive quiz, and Cyber Awareness Certificate." />
+  <meta name="theme-color" content="#060d1f" />
+  <title>CyberSafe India – Cyber Security &amp; Fraud Awareness Portal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/features.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Emergency Banner -->
+  <div class="top-banner" role="region" aria-label="Official cybercrime helpline information">
+    <div class="container top-banner-inner">
+      <span class="pulse-dot" aria-hidden="true"></span>
+      <p>
+        <strong>Cyber Fraud Emergency in India?</strong>
+        Call National Helpline
+        <a href="tel:1930" class="banner-link">1930</a>
+        immediately or report at
+        <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" class="banner-link">cybercrime.gov.in</a>.
+      </p>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#home" class="brand" aria-label="CyberSafe India Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 3L5 8.5V17.5C5 25.3 10.5 31.8 18 33.5C25.5 31.8 31 25.3 31 17.5V8.5L18 3Z" stroke="currentColor" stroke-width="2.2" fill="url(#navShieldGrad)"/>
+            <path d="M13 18.2L16.3 21.5L23.2 14.5" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="navShieldGrad" x1="5" y1="3" x2="31" y2="33.5" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#2563eb"/>
+                <stop offset="1" stop-color="#7c3aed"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">CyberSafe <span class="brand-accent">India</span></span>
+          <span class="brand-sub">Awareness Portal</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu" role="list">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#threats" class="nav-link">Threats</a></li>
+        <li><a href="#tips" class="nav-link">Safety Tips</a></li>
+        <li><a href="#fraud-awareness" class="nav-link">Fraud Guide</a></li>
+        <li><a href="#guardian" class="nav-link">Cyber Guardian</a></li>
+        <li><a href="#linkshield" class="nav-link">LinkShield</a></li>
+        <li><a href="#quiz" class="nav-link">Quiz</a></li>
+        <li><a href="#certificate" class="nav-link">Certificate</a></li>
+        <li><a href="#report" class="nav-link nav-cta">Report 1930</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Home / Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            College Community Awareness Project
+          </div>
+          <h1 class="hero-title">
+            Stay Safe. Stay Smart.<br />
+            <span class="gradient-text">Stay Cyber Secure.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Learn how online scams work, protect your UPI &amp; banking accounts, inspect suspicious links locally with LinkShield, chat with Cyber Guardian, and earn an educational Cyber Awareness Certificate.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#threats" class="btn btn-primary btn-lg">
+              Get Started
+              <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#linkshield" class="btn btn-secondary btn-lg">Try LinkShield</a>
+            <a href="#guardian" class="btn btn-ghost btn-lg">Ask Cyber Guardian</a>
+          </div>
+
+          <div class="hero-assurances" aria-label="Portal safety principles">
+            <div class="assurance-item">
+              <span class="assurance-icon" aria-hidden="true">🔒</span>
+              <span>No passwords or OTPs collected</span>
+            </div>
+            <div class="assurance-item">
+              <span class="assurance-icon" aria-hidden="true">🖥️</span>
+              <span>100% browser-local analysis</span>
+            </div>
+            <div class="assurance-item">
+              <span class="assurance-icon" aria-hidden="true">📞</span>
+              <span>Official 1930 guidance</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="hero-card-stack">
+            <div class="cyber-console">
+              <div class="console-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="console-title">CyberSafe Awareness Toolkit</span>
+              </div>
+              <div class="console-body">
+                <div class="toolkit-tile">
+                  <div class="tile-icon blue">🛡️</div>
+                  <div>
+                    <strong>Cyber Guardian</strong>
+                    <span>Interactive educational assistant</span>
+                  </div>
+                </div>
+                <div class="toolkit-tile">
+                  <div class="tile-icon purple">🔍</div>
+                  <div>
+                    <strong>LinkShield Analyzer</strong>
+                    <span>Heuristic URL inspection (offline)</span>
+                  </div>
+                </div>
+                <div class="toolkit-tile">
+                  <div class="tile-icon cyan">🧠</div>
+                  <div>
+                    <strong>Cyber Safety Quiz</strong>
+                    <span>Scenario-based practice test</span>
+                  </div>
+                </div>
+                <div class="toolkit-tile">
+                  <div class="tile-icon gold">🎓</div>
+                  <div>
+                    <strong>Awareness Certificate</strong>
+                    <span>Downloadable PDF &amp; print view</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="floating-pill pill-top">
+              <span class="pill-dot"></span> UPI PIN = Send Money Only
+            </div>
+            <div class="floating-pill pill-bottom">
+              <span class="pill-dot amber"></span> Never Share OTP / CVV
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Pillar Strip (Factual pillars, no fake statistics) -->
+      <div class="container pillar-strip">
+        <a href="#threats" class="pillar-card">
+          <span class="pillar-kicker">Learn</span>
+          <strong>Identify Common Threats</strong>
+          <span>Phishing, UPI, OTP &amp; fake sites</span>
+        </a>
+        <a href="#fraud-awareness" class="pillar-card">
+          <span class="pillar-kicker">Protect</span>
+          <strong>UPI &amp; Banking Safety</strong>
+          <span>Step-by-step red flags &amp; checks</span>
+        </a>
+        <a href="#linkshield" class="pillar-card">
+          <span class="pillar-kicker">Inspect</span>
+          <strong>LinkShield URL Check</strong>
+          <span>Spot lookalike &amp; risky links</span>
+        </a>
+        <a href="#report" class="pillar-card">
+          <span class="pillar-kicker">Act Fast</span>
+          <strong>Report via 1930</strong>
+          <span>Official cybercrime portal guide</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. Cyber Threats Section -->
+    <section id="threats" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Threat Library</span>
+          <h2 class="section-title">Understanding <span class="gradient-text">Cyber Threats</span></h2>
+          <p class="section-desc">
+            Explore common online threats affecting everyday internet and digital payment users in India. Use the search bar or category filters to learn warning signs and how to defend yourself.
+          </p>
+        </div>
+
+        <div class="filter-toolbar reveal" role="search" aria-label="Search and filter cyber threats">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <label for="threat-search" class="sr-only">Search cyber threats</label>
+            <input
+              type="search"
+              id="threat-search"
+              placeholder="Search threats (e.g., phishing, UPI, OTP, QR, fake website)..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="filter-chips" id="threat-filters" role="group" aria-label="Filter threats by category">
+            <button type="button" class="chip active" data-category="all">All Threats</button>
+            <button type="button" class="chip" data-category="financial">UPI &amp; Banking</button>
+            <button type="button" class="chip" data-category="web">Fake Sites &amp; Links</button>
+            <button type="button" class="chip" data-category="identity">Identity &amp; Accounts</button>
+            <button type="button" class="chip" data-category="manipulation">Social Engineering</button>
+          </div>
+        </div>
+
+        <p class="results-meta" id="threat-results-count" aria-live="polite"></p>
+        <div class="cards-grid threats-grid" id="threats-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. Safety Tips Section -->
+    <section id="tips" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Daily Cyber Hygiene</span>
+          <h2 class="section-title">Practical <span class="gradient-text">Safety Tips</span></h2>
+          <p class="section-desc">
+            Small, consistent habits prevent the majority of everyday phishing and payment scams. Review these practical checklists regularly.
+          </p>
+        </div>
+
+        <div class="tips-grid" id="tips-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Fraud Awareness Section (UPI & Banking Safety + Fake Websites) -->
+    <section id="fraud-awareness" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Scam Spotter</span>
+          <h2 class="section-title">Fraud Awareness &amp; <span class="gradient-text">Red Flags</span></h2>
+          <p class="section-desc">
+            Recognize real-world fraud patterns across UPI payments, online banking, fake websites, and phone calls before you tap, pay, or reply.
+          </p>
+        </div>
+
+        <div class="tabs-bar reveal" role="tablist" aria-label="Fraud awareness categories">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" aria-controls="fraud-panel" data-fraud-tab="all">All Scenarios</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="fraud-panel" data-fraud-tab="upi">UPI &amp; Banking Safety</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="fraud-panel" data-fraud-tab="websites">Identify Fake Websites</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="fraud-panel" data-fraud-tab="calls">OTP &amp; Call Scams</button>
+        </div>
+
+        <div id="fraud-panel" role="tabpanel" class="fraud-grid"></div>
+
+        <!-- Golden Rules Comparison Card -->
+        <div class="comparison-card reveal">
+          <div class="comparison-header">
+            <h3>Spot a Fake Website vs. Genuine Website</h3>
+            <p>Quick visual checks you can perform before entering personal details or making a payment.</p>
+          </div>
+          <div class="comparison-table-wrap">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th scope="col">Check Point</th>
+                  <th scope="col" class="th-good">Genuine Indicators</th>
+                  <th scope="col" class="th-bad">Warning Signs (Suspicious)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Domain Name</strong></td>
+                  <td>Exact official spelling (e.g., <code>sbi.co.in</code>, <code>cybercrime.gov.in</code>)</td>
+                  <td>Lookalike spelling, extra hyphens, or unusual endings (e.g., <code>sbi-kyc-update.xyz</code>)</td>
+                </tr>
+                <tr>
+                  <td><strong>Connection</strong></td>
+                  <td>Uses <code>https://</code> with a valid certificate for that exact domain</td>
+                  <td>Uses <code>http://</code> (unencrypted) or browser shows certificate warning</td>
+                </tr>
+                <tr>
+                  <td><strong>Urgency &amp; Popups</strong></td>
+                  <td>Calm communication; lets you verify inside the official app</td>
+                  <td>Countdown timers, "Account blocked in 2 hours", sudden lottery/refund popups</td>
+                </tr>
+                <tr>
+                  <td><strong>Sensitive Requests</strong></td>
+                  <td>Never asks for UPI PIN to receive money or OTP over a phone call</td>
+                  <td>Asks for OTP, ATM PIN, CVV, full card number, or screen-sharing app</td>
+                </tr>
+                <tr>
+                  <td><strong>Link Source</strong></td>
+                  <td>Typed directly in browser or accessed via official bookmark/app</td>
+                  <td>Arrives via unknown SMS, WhatsApp forward, or shortened redirect link</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="comparison-note">
+            <strong>Reminder:</strong> HTTPS alone does <em>not</em> guarantee a website is legitimate—phishing sites can also obtain HTTPS certificates. Always verify the exact domain name.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Cyber Guardian – Smart Security Assistant -->
+    <section id="guardian" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag tag-purple">Smart Security Assistant</span>
+          <h2 class="section-title">Cyber Guardian <span class="gradient-text-purple">Assistant</span></h2>
+          <p class="section-desc">
+            Ask cybersecurity questions and receive structured, beginner-friendly educational guidance about phishing, UPI fraud, OTP scams, fake websites, social engineering, and password security.
+          </p>
+        </div>
+
+        <div class="warning-callout reveal" role="note">
+          <span class="callout-icon" aria-hidden="true">⚠️</span>
+          <div>
+            <strong>Educational Tool Only:</strong> Cyber Guardian is a local, rule-based JavaScript assistant for learning purposes. It is <strong>not</strong> an official cybercrime reporting service and is <strong>not</strong> connected to any bank, UPI provider, or government database. <strong>Never enter real passwords, OTPs, PINs, card numbers, or personal details.</strong>
+          </div>
+        </div>
+
+        <div class="guardian-layout reveal">
+          <!-- Suggested Questions Sidebar -->
+          <aside class="guardian-sidebar" aria-label="Suggested cybersecurity questions">
+            <div class="sidebar-card">
+              <h3>Suggested Questions</h3>
+              <p class="sidebar-hint">Click any question to ask Cyber Guardian:</p>
+              <div class="suggested-list" id="guardian-suggestions"></div>
+            </div>
+
+            <div class="sidebar-card compact-card">
+              <h3>Topics Covered</h3>
+              <ul class="topic-pills" role="list">
+                <li>Phishing</li>
+                <li>UPI Fraud</li>
+                <li>OTP Scams</li>
+                <li>Fake Websites</li>
+                <li>Social Engineering</li>
+                <li>Password Security</li>
+                <li>QR Code Scams</li>
+                <li>Cybercrime 1930</li>
+              </ul>
+            </div>
+          </aside>
+
+          <!-- Chat Panel -->
+          <div class="chat-panel" role="region" aria-label="Cyber Guardian chat interface">
+            <div class="chat-header">
+              <div class="chat-bot-info">
+                <div class="bot-avatar" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2L4 5.5V11.5C4 16.5 7.4 20.9 12 22C16.6 20.9 20 16.5 20 11.5V5.5L12 2Z" stroke="currentColor" stroke-width="1.8" fill="rgba(124,58,237,0.35)"/>
+                    <circle cx="9.5" cy="11.5" r="1.2" fill="#e2e8f0"/>
+                    <circle cx="14.5" cy="11.5" r="1.2" fill="#e2e8f0"/>
+                    <path d="M9.5 15C10.3 15.8 11.1 16.2 12 16.2C12.9 16.2 13.7 15.8 14.5 15" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="bot-name">Cyber Guardian</div>
+                  <div class="bot-status"><span class="status-dot" aria-hidden="true"></span> Rule-based Educational Mode (Local)</div>
+                </div>
+              </div>
+              <button type="button" class="btn btn-sm btn-ghost" id="guardian-clear-btn" aria-label="Clear chat conversation">
+                Clear Chat
+              </button>
+            </div>
+
+            <div class="chat-messages" id="guardian-messages" role="log" aria-live="polite" aria-label="Chat messages"></div>
+
+            <div id="guardian-privacy-alert" class="privacy-inline-alert" role="alert" hidden></div>
+
+            <form class="chat-input-bar" id="guardian-form" novalidate>
+              <label for="guardian-input" class="sr-only">Ask a cybersecurity question</label>
+              <input
+                type="text"
+                id="guardian-input"
+                maxlength="300"
+                placeholder="Ask about phishing, UPI fraud, OTP scams, passwords..."
+                autocomplete="off"
+              />
+              <button type="submit" class="btn btn-purple" id="guardian-send-btn">
+                Send
+                <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 10L17 3L10 17L9 11L3 10Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              </button>
+            </form>
+            <p class="chat-footnote">Do not type passwords, OTPs, bank account numbers, or Aadhaar/PAN details.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. LinkShield – Phishing URL Awareness Analyzer -->
+    <section id="linkshield" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Offline Heuristic Checker</span>
+          <h2 class="section-title">LinkShield <span class="gradient-text">URL Analyzer</span></h2>
+          <p class="section-desc">
+            Paste a website URL to inspect common educational phishing warning signs locally in your browser. LinkShield <strong>never opens, visits, fetches, or downloads</strong> anything from submitted URLs.
+          </p>
+        </div>
+
+        <div class="warning-callout callout-blue reveal" role="note">
+          <span class="callout-icon" aria-hidden="true">ℹ️</span>
+          <div>
+            <strong>Important Disclaimer:</strong> LinkShield is an <strong>educational heuristic checker</strong>, not a guaranteed malware or phishing detector. Even if few or no warning signs are detected, a link is <strong>never guaranteed safe</strong>. Always verify URLs through official bookmarks or apps.
+          </div>
+        </div>
+
+        <div class="linkshield-card reveal">
+          <form id="linkshield-form" class="ls-form" novalidate>
+            <label for="linkshield-input" class="ls-label">Enter or paste a URL to inspect locally</label>
+            <div class="ls-input-row">
+              <div class="ls-input-wrap">
+                <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M8 12L12 8M9.5 14.5L7.8 16.2C6.4 17.6 4.1 17.6 2.7 16.2C1.3 14.8 1.3 12.5 2.7 11.1L4.4 9.4M10.5 5.5L12.2 3.8C13.6 2.4 15.9 2.4 17.3 3.8C18.7 5.2 18.7 7.5 17.3 8.9L15.6 10.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+                <input
+                  type="text"
+                  id="linkshield-input"
+                  placeholder="Example: http://192.168.1.50/sbi-kyc-verify-login"
+                  autocomplete="off"
+                  spellcheck="false"
+                  aria-describedby="linkshield-error"
+                />
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg" id="linkshield-analyze-btn">
+                Analyze URL
+              </button>
+              <button type="button" class="btn btn-ghost btn-lg" id="linkshield-clear-btn">Clear</button>
+            </div>
+            <p id="linkshield-error" class="form-error" role="alert" hidden></p>
+          </form>
+
+          <div class="ls-samples" aria-label="Safe educational sample URLs for testing">
+            <span class="samples-label">Try safe demo examples:</span>
+            <button type="button" class="sample-btn" data-sample-url="http://198.51.100.14/upi-refund/verify-login?account=update">IP Address + HTTP</button>
+            <button type="button" class="sample-btn" data-sample-url="https://sbi-kyc.secure-login.account-verify.example.xyz/confirm-otp">Lookalike + Subdomains</button>
+            <button type="button" class="sample-btn" data-sample-url="http://bit.ly/claim-free-cashback-kyc-now">Shortener + Keywords</button>
+            <button type="button" class="sample-btn" data-sample-url="https://secure.example.org/help@evil.test/login-verify">Unusual @ Character</button>
+            <button type="button" class="sample-btn" data-sample-url="https://www.cybercrime.gov.in/">Official Format Sample</button>
+          </div>
+
+          <div id="linkshield-results" class="ls-results" aria-live="polite" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Cyber Safety Quiz -->
+    <section id="quiz" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Interactive Assessment</span>
+          <h2 class="section-title">Cyber Safety <span class="gradient-text">Quiz</span></h2>
+          <p class="section-desc">
+            Test your awareness with 10 real-world scenarios covering UPI, OTPs, phishing, fake websites, and password hygiene. Score at least <strong>60%</strong> to help unlock your Cyber Awareness Certificate.
+          </p>
+        </div>
+
+        <div class="quiz-shell reveal" id="quiz-container">
+          <!-- Rendered dynamically by js/quiz.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Cyber Awareness Certificate Generator -->
+    <section id="certificate" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag tag-gold">Learning Progress &amp; Recognition</span>
+          <h2 class="section-title">Cyber Awareness <span class="gradient-text-gold">Certificate Generator</span></h2>
+          <p class="section-desc">
+            Complete the required learning modules and pass the Cyber Safety Quiz to generate, print, or download your personalized Certificate of Cyber Awareness as a PDF.
+          </p>
+        </div>
+
+        <div class="warning-callout callout-gold reveal" role="note">
+          <span class="callout-icon" aria-hidden="true">📜</span>
+          <div>
+            <strong>Disclaimer:</strong> This certificate is generated locally for educational encouragement as part of a college community project. It is <strong>not</strong> an officially accredited, government-issued, or professional cybersecurity certification.
+          </div>
+        </div>
+
+        <div class="cert-dashboard reveal">
+          <!-- Eligibility & Progress Panel -->
+          <div class="cert-panel">
+            <div class="cert-panel-head">
+              <h3>1. Complete Learning Modules</h3>
+              <span class="progress-badge" id="modules-progress-badge">0 / 5 Completed</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="overall-progress-bar" aria-label="Overall certificate progress">
+              <div class="progress-fill" id="overall-progress-fill" style="width: 0%"></div>
+            </div>
+            <p class="progress-summary-text" id="overall-progress-text">Complete all 5 learning modules and score at least 60% in the quiz to unlock your certificate.</p>
+
+            <div class="modules-list" id="learning-modules-list"></div>
+          </div>
+
+          <!-- Quiz Status & Name Form -->
+          <div class="cert-panel">
+            <div class="cert-panel-head">
+              <h3>2. Quiz Status &amp; Participant Name</h3>
+              <span class="progress-badge" id="quiz-status-badge">Not Attempted</span>
+            </div>
+
+            <div class="eligibility-checklist" id="eligibility-checklist"></div>
+
+            <form id="certificate-form" class="cert-form" novalidate>
+              <label for="participant-name" class="ls-label">Full Name (as it should appear on the certificate)</label>
+              <input
+                type="text"
+                id="participant-name"
+                maxlength="60"
+                placeholder="Enter your full name (letters and spaces)"
+                autocomplete="name"
+                aria-describedby="cert-name-error"
+              />
+              <p id="cert-name-error" class="form-error" role="alert" hidden></p>
+
+              <div class="cert-form-actions">
+                <button type="submit" class="btn btn-gold btn-lg" id="generate-cert-btn">
+                  Generate Certificate
+                </button>
+                <button type="button" class="btn btn-ghost btn-sm" id="reset-progress-btn">
+                  Reset Saved Progress
+                </button>
+              </div>
+              <p class="cert-hint">Progress is stored locally in your browser using <code>localStorage</code>. No name or score is sent to any server.</p>
+            </form>
+          </div>
+        </div>
+
+        <!-- Generated Certificate Preview & Actions -->
+        <div id="certificate-output" class="cert-output-wrap" hidden>
+          <div class="cert-actions-bar no-print">
+            <div>
+              <strong>Your Certificate is Ready!</strong>
+              <span id="cert-id-summary" class="cert-id-pill"></span>
+            </div>
+            <div class="cert-btn-group">
+              <button type="button" class="btn btn-gold" id="download-pdf-btn">
+                <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 3V13M10 13L6 9M10 13L14 9M4 16H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Download Certificate as PDF
+              </button>
+              <button type="button" class="btn btn-secondary" id="print-cert-btn">
+                <svg class="btn-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M6 7V3H14V7M6 14H4V9C4 7.9 4.9 7 6 7H14C15.1 7 16 7.9 16 9V14H14M6 12H14V17H6V12Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+                Print Certificate
+              </button>
+            </div>
+          </div>
+
+          <div class="certificate-stage" id="certificate-printable">
+            <div class="certificate-frame">
+              <div class="cert-corner tl" aria-hidden="true"></div>
+              <div class="cert-corner tr" aria-hidden="true"></div>
+              <div class="cert-corner bl" aria-hidden="true"></div>
+              <div class="cert-corner br" aria-hidden="true"></div>
+
+              <div class="cert-inner">
+                <div class="cert-brand-row">
+                  <div class="cert-shield-emblem" aria-hidden="true">
+                    <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M32 4L8 14V31C8 46.2 18.2 57.5 32 61C45.8 57.5 56 46.2 56 31V14L32 4Z" fill="#0f2557" stroke="#d4af37" stroke-width="3"/>
+                      <path d="M32 11L14 18.5V30.8C14 42.3 21.8 51.1 32 54C42.2 51.1 50 42.3 50 30.8V18.5L32 11Z" fill="rgba(212,175,55,0.14)" stroke="#f0d068" stroke-width="1.4"/>
+                      <path d="M23 32.5L29 38.5L42 25.5" stroke="#f0d068" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <div class="cert-brand-text">
+                    <span class="cert-org">CYBERSAFE INDIA</span>
+                    <span class="cert-org-sub">Cyber Security &amp; Fraud Awareness Portal</span>
+                  </div>
+                </div>
+
+                <p class="cert-eyebrow">Educational Recognition · College Community Project</p>
+                <h3 class="cert-main-title">Certificate of Cyber Awareness</h3>
+                <p class="cert-presented">This is proudly presented to</p>
+                <div class="cert-recipient" id="cert-preview-name">Participant Name</div>
+                <div class="cert-gold-rule" aria-hidden="true"></div>
+                <p class="cert-body-text">
+                  for successfully completing all <strong>5 CyberSafe India Learning Modules</strong>
+                  (Phishing Awareness, UPI &amp; Banking Safety, Fake Websites &amp; Link Safety, OTP &amp; Social Engineering, and Password &amp; Reporting Hygiene)
+                  and demonstrating foundational digital safety knowledge on the Cyber Safety Quiz.
+                </p>
+
+                <div class="cert-meta-row">
+                  <div class="cert-meta-box">
+                    <span class="cert-meta-label">Quiz Score</span>
+                    <strong class="cert-meta-val" id="cert-preview-score">0%</strong>
+                  </div>
+                  <div class="cert-meta-box">
+                    <span class="cert-meta-label">Completion Date</span>
+                    <strong class="cert-meta-val" id="cert-preview-date">—</strong>
+                  </div>
+                  <div class="cert-meta-box">
+                    <span class="cert-meta-label">Certificate ID</span>
+                    <strong class="cert-meta-val cert-id-mono" id="cert-preview-id">CSI-0000</strong>
+                  </div>
+                </div>
+
+                <div class="cert-footer-row">
+                  <div class="cert-sig-block">
+                    <span class="cert-sig-line">CyberSafe India Portal</span>
+                    <span class="cert-sig-caption">Community Awareness Initiative</span>
+                  </div>
+                  <div class="cert-seal" aria-hidden="true">
+                    <span>STAY<br />CYBER<br />SECURE</span>
+                  </div>
+                  <div class="cert-sig-block">
+                    <span class="cert-sig-line">Self-Paced Completion</span>
+                    <span class="cert-sig-caption">Not Officially Accredited</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Report Cyber Crime Section -->
+    <section id="report" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag tag-danger">Official Help Channels</span>
+          <h2 class="section-title">Report <span class="gradient-text">Cyber Crime</span></h2>
+          <p class="section-desc">
+            This awareness portal does <strong>not</strong> accept or submit cybercrime complaints. If you experience online fraud, contact official Indian law enforcement and your bank immediately.
+          </p>
+        </div>
+
+        <div class="report-hero-grid reveal">
+          <div class="report-card primary-report">
+            <div class="report-badge">24×7 Toll-Free Helpline</div>
+            <div class="helpline-number">1930</div>
+            <h3>National Cyber Crime Reporting Helpline</h3>
+            <p>
+              For financial cyber fraud (UPI, debit/credit card, net banking, or wallet scams), calling <strong>1930</strong> quickly helps authorities coordinate with banks and payment intermediaries to try to freeze fraudulent transactions.
+            </p>
+            <a href="tel:1930" class="btn btn-primary btn-lg">Call 1930 Now</a>
+          </div>
+
+          <div class="report-card">
+            <div class="report-badge blue-badge">Official Government Portal</div>
+            <h3 class="portal-heading">cybercrime.gov.in</h3>
+            <p>
+              File complaints online through the Ministry of Home Affairs' <strong>National Cyber Crime Reporting Portal</strong> for financial fraud, identity theft, phishing, social media abuse, and other cyber offences.
+            </p>
+            <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+              Visit Official Portal ↗
+            </a>
+            <p class="tiny-note">Opens official Government of India website in a new tab.</p>
+          </div>
+        </div>
+
+        <div class="steps-grid reveal">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h4>Act Immediately</h4>
+            <p>Call <strong>1930</strong> and contact your bank's official customer care right away to block affected cards, UPI IDs, or net banking access.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h4>Preserve Evidence</h4>
+            <p>Do <strong>not</strong> delete SMS alerts, transaction IDs (UTR), screenshots of chats, scammer phone numbers, URLs, or email headers.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h4>Submit Official Complaint</h4>
+            <p>Register your complaint on <strong>https://cybercrime.gov.in/</strong> and keep the acknowledgement number safely for follow-up.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">04</span>
+            <h4>Secure Your Accounts</h4>
+            <p>Change passwords from a clean device, enable two-factor authentication (2FA), and uninstall any suspicious or remote-access apps.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. About Us Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-grid reveal">
+          <div class="about-main">
+            <span class="section-tag">About This Project</span>
+            <h2 class="section-title">About <span class="gradient-text">CyberSafe India</span></h2>
+            <p>
+              <strong>CyberSafe India</strong> is an individual college community project created to make practical cybersecurity and online fraud awareness accessible, visual, and easy to understand for students, families, and everyday digital citizens in India.
+            </p>
+            <p>
+              As UPI payments, mobile banking, online shopping, and digital services grow across everyday life, awareness of social engineering, phishing links, OTP scams, and fake websites becomes an essential life skill. This portal brings together interactive learning tools built purely with <strong>HTML, CSS, and JavaScript</strong>.
+            </p>
+          </div>
+
+          <div class="about-cards">
+            <div class="principle-card">
+              <h4>🎯 Project Purpose</h4>
+              <p>Educate users to recognize fraud patterns calmly and act swiftly using official reporting channels.</p>
+            </div>
+            <div class="principle-card">
+              <h4>🤝 Ethical &amp; Honest</h4>
+              <p>No fake statistics, no fabricated testimonials, and no simulated government or banking integrations.</p>
+            </div>
+            <div class="principle-card">
+              <h4>🔐 Privacy by Design</h4>
+              <p>Never requests real OTPs, passwords, PINs, or financial credentials. All tools run locally in your browser.</p>
+            </div>
+            <div class="principle-card">
+              <h4>💻 Open Web Tech</h4>
+              <p>Clean, modular, accessible HTML5, CSS3, and vanilla JavaScript organized for study and extension in VS Code.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Learning Module Modal (for Certificate Generator) -->
+  <div class="modal-overlay" id="module-modal" role="dialog" aria-modal="true" aria-labelledby="module-modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="section-tag" id="module-modal-tag">Module</span>
+          <h3 id="module-modal-title">Module Title</h3>
+        </div>
+        <button type="button" class="modal-close" id="module-modal-close" aria-label="Close module viewer">✕</button>
+      </div>
+      <div class="modal-body" id="module-modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost" id="module-modal-cancel">Close</button>
+        <button type="button" class="btn btn-gold" id="module-modal-complete">Mark Module as Completed ✓</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer no-print">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-text">
+            <span class="brand-title">CyberSafe <span class="brand-accent">India</span></span>
+            <span class="brand-sub">Cyber Security &amp; Fraud Awareness Portal</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          An individual college community project dedicated to promoting safe digital habits, fraud awareness, and responsible cybercrime reporting.
+        </p>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#threats">Cyber Threats</a></li>
+          <li><a href="#tips">Safety Tips</a></li>
+          <li><a href="#fraud-awareness">Fraud Awareness</a></li>
+          <li><a href="#about">About Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Interactive Tools</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="#guardian">Cyber Guardian Assistant</a></li>
+          <li><a href="#linkshield">LinkShield URL Analyzer</a></li>
+          <li><a href="#quiz">Cyber Safety Quiz</a></li>
+          <li><a href="#certificate">Certificate Generator</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Official Reporting</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="tel:1930">Helpline: <strong>1930</strong></a></li>
+          <li><a href="https://cybercrime.gov.in/" target="_blank" rel="noopener noreferrer">cybercrime.gov.in ↗</a></li>
+          <li><span class="footer-note-text">Always verify official bank customer care numbers on the back of your card or official app.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>CyberSafe India — Educational College Community Project. Built with HTML, CSS &amp; JavaScript.</p>
+        <p>Not an official government portal. Never share OTPs, PINs, or passwords.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts (modular & ordered) -->
+  <script src="js/data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/guardian.js"></script>
+  <script src="js/linkshield.js"></script>
+  <script src="js/certificate.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
